@@ -32,4 +32,4 @@ List of 3
 ```
 
 **Output**:
-![]( PLTK/visualization_tools/plotScatterLine/demo-output.png )
+![]( https://github.com/quevedor2/PLTK/blob/master/visualization_tools/plotScatterLine/demo-output.png )
