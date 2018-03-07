@@ -39,6 +39,7 @@ List of 3
 
 **Usage**: demo.plotScatterLine()
 * groups = a labeled matrix, dataframe or list containing multiple groups (cols)
+* xmat = A vector or single row matrix containing the point estimates you want to graph.  Labels are obtained from the column names
 * col.idx = If a dataframe or matrix is supplied, make sure to list the TWO columns that you want to analyze
 * f1col = Colour for group one [default='black']
 * f2col = Colour for group two [default='red']
