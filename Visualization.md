@@ -33,3 +33,21 @@ List of 3
 
 **Output**:
 ![]( https://github.com/quevedor2/PLTK/blob/master/visualization_tools/plotScatterLine/demo-output.png )
+
+## R: plotScatterLine()
+**Purpose**: Creates a KDE curve for two datasets and calculates the likelihood ratio between the curves by calculating the natural log-ratio of point-probability estimates between the two datasets.  Originally used to quantify the differences in drug-sensitivity for a given cell line (REH) between two datasets (CCLE and GDSC) for paclitaxel.
+
+**Usage**: demo.plotScatterLine()
+* groups = a labeled matrix, dataframe or list containing multiple groups (cols)
+* col.idx = If a dataframe or matrix is supplied, make sure to list the TWO columns that you want to analyze
+* f1col = Colour for group one [default='black']
+* f2col = Colour for group two [default='red']
+* gen.plot = Generates a plot [default=TRUE]
+* addSegments = Includes rectangular segments to help visualize the ratios [default=TRUE]
+* ...
+
+**Usage**:
+demo.plotLikelihoodRatio()
+
+**Output**:
+![]( https://github.com/pughlab/PLTK/blob/master/visualization_tools/plotLikelihoodRatio/plotLikelihoodRatio_demo.png )
