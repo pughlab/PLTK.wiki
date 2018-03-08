@@ -45,7 +45,7 @@ List of 3
 * f2col = Colour for group two [default='red']
 * gen.plot = Generates a plot [default=TRUE]
 * addSegments = Includes rectangular segments to help visualize the ratios [default=TRUE]
-* ...
+* ... = Passed into plot() and density()
 
 **Usage**:
 demo.plotLikelihoodRatio()
