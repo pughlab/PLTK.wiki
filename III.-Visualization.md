@@ -1,5 +1,3 @@
-# Visualization
-
 ## R: plotScatterLine()
 **Purpose**: Creates a stripchart, boxplot, or violin plot for each group and then offers the option to link changes between individual elements between groups. If rownames or a labelled vector in a list is provided, it will annotate the top X differences between groups based on taking the max difference for a given element across all groups.
 
