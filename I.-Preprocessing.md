@@ -1,5 +1,3 @@
-# Preprocessing Tools
-
 ## R: utils.R
 **Purpose**: A set of small R functions that extends the functionality of existing R functions, or creates helper/wrapper scripts for standardizing data formats
 
