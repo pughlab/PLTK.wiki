@@ -7,7 +7,7 @@
 * gr = a granges object; useful to convert it using utils.R::dataframeToGranges() function
 * binsize = Maximum length of segments you are interested in
 
-**Output**:
+**Output**: A list containing of all regions containing consecutive segments.  The regions are labelled under elementMetadata as Bins (i.e. bin2), while the longest string of consecutive segments are labelled as subs (i.e. sub1).
 ```
 $bin2
 GRanges object with 3 ranges and 2 metadata columns:
